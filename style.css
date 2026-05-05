@@ -530,10 +530,33 @@ footer {
 
 .copyright {
   border-top: 1px solid rgba(255, 255, 255, 0.1);
-  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
   padding: 2rem 0;
   font-size: 0.9rem;
   color: rgba(255, 255, 255, 0.6);
+}
+
+.designer-credit {
+  font-size: 0.92rem;
+  color: var(--text-light);
+}
+
+.designer-credit p {
+  margin: 0;
+}
+
+.designer-credit a {
+  color: #fed301;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.designer-credit a:hover {
+  color: #fed301;
 }
 
 /* Animations */
@@ -612,6 +635,11 @@ footer {
 
   .section-title {
     font-size: 2rem;
+  }
+
+  .copyright {
+    flex-direction: column;
+    text-align: center;
   }
 }
 
